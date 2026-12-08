@@ -12,12 +12,13 @@
 <meta property="og:title" content="SSB ICT Solutions — Digital Skills Training in Nigeria" />
 <meta property="og:description" content="Live, instructor-led training in web development, design, marketing, SEO and AI automation. Beginner friendly. Certificates included." />
 <meta property="og:url" content="https://ssbicttraining.com/" />
-<meta property="og:image" content="https://ssbicttraining.com/favicon.svg" />
+<meta property="og:image" content="https://ssbicttraining.com/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="SSB ICT Solutions — Digital Skills Training in Nigeria" />
 <meta name="twitter:description" content="Live, instructor-led digital skills training in Nigeria. Web, design, marketing, SEO and AI automation. Certificates included." />
-<meta name="twitter:image" content="https://ssbicttraining.com/favicon.svg" />
+<meta name="twitter:image" content="https://ssbicttraining.com/og-image.png" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
@@ -200,6 +201,12 @@
   .footer-links a{color:var(--muted);text-decoration:none;font-size:13px;transition:color .2s}
   .footer-links a:hover{color:var(--green)}
 
+
+  /* FLOATING WHATSAPP */
+  .wa-float{position:fixed;bottom:30px;left:30px;width:54px;height:54px;background:#25D366;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.35);z-index:101;transition:transform .2s,box-shadow .2s}
+  .wa-float:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.4)}
+  .wa-float svg{width:26px;height:26px;fill:currentColor}
+  @media(max-width:520px){.wa-float{left:18px;bottom:22px;width:50px;height:50px}}
   /* BACK TO TOP */
   .back-to-top{position:fixed;bottom:30px;right:30px;width:50px;height:50px;background:var(--green);color:var(--black);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;cursor:pointer;opacity:0;visibility:hidden;transition:all .3s;z-index:101;border:none;box-shadow:0 4px 14px rgba(22,163,74,.4)}
   .back-to-top.active{opacity:1;visibility:visible}
@@ -232,6 +239,10 @@
     .section-divider{margin:0 24px}
     .form-row{grid-template-columns:1fr}
     .hero-counters{gap:20px}
+
+    .testimonials-section{padding:70px 24px}
+    .hero-visual{display:block}
+    .courses-ticker{max-height:280px}
   }
 
   /* TESTIMONIALS */
@@ -256,11 +267,6 @@
   .form-msg.err{display:block;background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.4);color:#fca5a5}
   .form-msg a{color:var(--green);font-weight:600}
 
-  @media(max-width:900px){
-    .testimonials-section{padding:70px 24px}
-    .hero-visual{display:block}
-    .courses-ticker{max-height:280px}
-  }
 
   @media(max-width:520px){
     .hero{padding:40px 18px 48px}
