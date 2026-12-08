@@ -51,15 +51,8 @@
   .nav-cta{background:var(--green);color:var(--black)!important;padding:10px 22px;border-radius:100px;font-weight:700!important;font-size:14px!important;transition:all .2s!important}
   .nav-cta:hover{background:var(--green-light)!important;transform:translateY(-1px)}
 
-  /* VIBE CODING PROMO STRIP */
-  .vibe-promo{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:73px;padding:13px 24px;text-align:center;background:linear-gradient(90deg,#F59E0B,#FBBF24,#F59E0B);color:#1a0d02;text-decoration:none;font-weight:700;font-size:14.5px;position:relative;z-index:5}
-  .vibe-promo b{background:#0B0D0C;color:#fff;padding:6px 16px;border-radius:100px;font-size:12.5px;letter-spacing:.03em;white-space:nowrap;transition:transform .2s}
-  .vibe-promo:hover b{transform:translateX(4px)}
-  .vibe-promo span{animation:vibeBlink 2.6s ease-in-out infinite}
-  @keyframes vibeBlink{0%,100%{opacity:1}50%{opacity:.7}}
-
   /* HERO */
-  .hero{min-height:calc(100vh - 73px);display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:56px 80px 72px;position:relative;overflow:hidden;gap:60px}
+  .hero{min-height:calc(100vh - 73px);margin-top:73px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:56px 80px 72px;position:relative;overflow:hidden;gap:60px}
   .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 80% 50%,rgba(22,163,74,.08) 0%,transparent 70%),radial-gradient(ellipse 40% 40% at 20% 80%,rgba(245,158,11,.06) 0%,transparent 60%)}
   .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(22,163,74,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(22,163,74,.04) 1px,transparent 1px);background-size:60px 60px}
   .hero-content{position:relative;z-index:2}
@@ -70,7 +63,7 @@
   .hero h1 .accent{color:var(--green)}
   .hero h1 .accent2{color:var(--orange)}
   .hero-sub{font-size:17px;color:var(--muted);line-height:1.7;max-width:480px;margin-bottom:30px;animation:fadeUp .6s .2s ease both}
-  .hero-counters{display:flex;gap:32px;margin-bottom:38px;animation:fadeUp .6s .25s ease both}
+  .hero-counters{display:flex;gap:32px;margin-bottom:38px;animation:fadeUp .6s .25s ease both;flex-wrap:wrap}
   .hero-count .big{font-family:'Outfit',sans-serif;font-size:32px;font-weight:900;color:var(--green);line-height:1}
   .hero-count .small{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
   .hero-actions{display:flex;gap:16px;flex-wrap:wrap;animation:fadeUp .6s .3s ease both}
@@ -87,7 +80,6 @@
   .ticker-track:hover{animation-play-state:paused}
   @keyframes tickerScroll{0%{transform:translateY(0)}100%{transform:translateY(-50%)}}
   .ticker-pill{background:var(--card-bg);border:1px solid rgba(22,163,74,.15);border-radius:14px;padding:15px 18px;display:flex;align-items:center;gap:12px;backdrop-filter:blur(10px)}
-  .ticker-pill .pill-icon{font-size:22px;flex-shrink:0}
   .ticker-pill .pill-name{font-weight:600;font-size:14px;color:var(--white)}
   .ticker-pill .pill-dur{font-size:12px;color:var(--muted);margin-left:auto;padding-left:16px;flex-shrink:0}
   .ticker-pill .pill-cat{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:100px;flex-shrink:0}
@@ -123,12 +115,11 @@
   .filter-btn{background:transparent;border:1px solid rgba(22,163,74,.2);color:var(--muted);padding:9px 20px;border-radius:100px;font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s;letter-spacing:.02em}
   .filter-btn:hover{border-color:var(--green);color:var(--green)}
   .filter-btn.active{background:var(--green);border-color:var(--green);color:var(--black)}
-  .courses-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;max-width:1200px;margin:0 auto}
+  .courses-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:22px;max-width:1200px;margin:0 auto}
   .course-card{background:var(--card-bg);border:1px solid rgba(22,163,74,.1);border-radius:22px;overflow:hidden;transition:all .3s;position:relative;display:flex;flex-direction:column}
   .course-card:hover{border-color:rgba(22,163,74,.35);transform:translateY(-5px);box-shadow:0 24px 60px rgba(0,0,0,.5)}
   .course-card.hidden{display:none}
   .course-card-top{padding:26px 26px 18px;background:linear-gradient(135deg,rgba(22,163,74,.05),transparent);border-bottom:1px solid rgba(22,163,74,.07);position:relative}
-  .course-icon{font-size:34px;margin-bottom:12px;display:block}
   .course-cat-badge{position:absolute;top:18px;right:18px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:100px}
   .cat-dev{background:rgba(22,163,74,.12);color:var(--green)}
   .cat-marketing{background:rgba(245,158,11,.12);color:var(--orange)}
@@ -145,7 +136,7 @@
   .course-meta{display:flex;gap:14px;padding-top:12px;border-top:1px solid rgba(22,163,74,.07);flex-wrap:wrap}
   .meta-item{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
   .meta-item span{color:var(--white);font-weight:600}
-  .course-card-footer{padding:16px 26px;border-top:1px solid rgba(22,163,74,.07);display:flex;align-items:center;justify-content:space-between}
+  .course-card-footer{padding:16px 26px;border-top:1px solid rgba(22,163,74,.07);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .course-price{font-family:'Outfit',sans-serif;font-size:22px;font-weight:800;color:var(--white)}
   .course-price sub{font-size:12px;font-weight:500;color:var(--muted);vertical-align:baseline;margin-left:2px}
   .course-enroll-btn{background:var(--green);color:var(--black);padding:9px 20px;border-radius:100px;font-size:13px;font-weight:700;text-decoration:none;border:none;cursor:pointer;font-family:'Space Grotesk',sans-serif;transition:all .2s}
@@ -233,8 +224,7 @@
     .nav-links a{font-size:20px;color:var(--white)}
     .nav-links .nav-cta{font-size:18px!important}
     .mobile-nav-toggle{display:block}
-    .hero{grid-template-columns:1fr;padding:50px 24px 60px;gap:40px}
-    .vibe-promo{margin-top:69px;font-size:13px;gap:10px;padding:12px 18px}
+    .hero{grid-template-columns:1fr;margin-top:69px;padding:50px 24px 60px;gap:40px;min-height:auto}
     .hero-visual{display:none} .about,.courses-section,.structure-section,.faq-section,.contact-section{padding:70px 24px}
     .about-inner,.structure-inner,.contact-inner{grid-template-columns:1fr;gap:40px}
     footer{flex-direction:column;gap:20px;padding:28px 24px;text-align:center}
@@ -246,7 +236,7 @@
 
   /* TESTIMONIALS */
   .testimonials-section{padding:100px 80px}
-  .testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;max-width:1200px;margin:0 auto}
+  .testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px;max-width:1200px;margin:0 auto}
   .testimonial-card{background:var(--card-bg);border:1px solid rgba(22,163,74,.1);border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;gap:14px;transition:all .3s}
   .testimonial-card:hover{border-color:rgba(22,163,74,.3);transform:translateY(-4px)}
   .testimonial-stars{color:var(--orange);font-size:15px;letter-spacing:2px}
@@ -272,6 +262,27 @@
     .courses-ticker{max-height:280px}
   }
 
+  @media(max-width:520px){
+    .hero{padding:40px 18px 48px}
+    .hero h1{letter-spacing:-1px}
+    .hero-sub{font-size:15px}
+    .hero-counters{gap:16px 24px}
+    .hero-count .big{font-size:28px}
+    .hero-actions{flex-direction:column;align-items:flex-start}
+    .hero-actions .btn-primary,.hero-actions .btn-secondary{width:100%;justify-content:center;text-align:center}
+    .about,.courses-section,.structure-section,.faq-section,.contact-section,.testimonials-section{padding:56px 18px}
+    .section-divider{margin:0 18px}
+    .course-card-top{padding:22px 20px 16px}
+    .course-card-body{padding:16px 20px}
+    .course-card-footer{padding:14px 20px}
+    .course-price{font-size:20px}
+    .filter-bar{gap:8px}
+    .filter-btn{padding:8px 14px;font-size:12px}
+    .contact-form-wrap,.contact-form{width:100%}
+    footer{padding:24px 18px}
+    .nav-logo-text{font-size:18px}
+  }
+
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
     .ticker-track{animation:none!important}
@@ -286,7 +297,7 @@
   "description": "Digital skills training and tech services for young learners, founders and professionals in Nigeria.",
   "url": "https://ssbicttraining.com/",
   "email": "sholy.sam007@gmail.com",
-  "telephone": "+2347034937176",
+  "telephone": "+234 704 707 7731",
   "founder": { "@type": "Person", "name": "Samuel Shola" },
   "address": { "@type": "PostalAddress", "addressCountry": "NG" },
   "areaServed": "NG",
@@ -351,7 +362,6 @@
     <li><a href="#about">About</a></li>
     <li><a href="#courses">Courses</a></li>
     <li><a href="#structure">How It Works</a></li>
-    <li><a href="vibe-coding.html" style="color:var(--orange);font-weight:700">Vibe Coding ₦10k</a></li>
     <li><a href="#enroll" class="nav-cta">Enroll Now</a></li>
   </ul>
   <button class="mobile-nav-toggle" aria-controls="nav-links-list" aria-expanded="false" aria-label="Toggle navigation menu">
@@ -359,19 +369,13 @@
   </button>
 </nav>
 
-<!-- VIBE CODING PROMO -->
-<a href="vibe-coding.html" class="vibe-promo">
-  <span>EARLY BIRD ENDS SOON — 2-Day Vibe Coding Training is now ₦10,000 (Regular ₦15,000)</span>
-  <b>Claim your spot →</b>
-</a>
-
 <!-- HERO -->
 <section class="hero">
   <div class="hero-bg" aria-hidden="true"></div>
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="hero-content">
     <div class="hero-badge">Now Enrolling — 2026 Cohort</div>
-    <h1>Master <span class="accent">Digital Skills</span><br>That <span class="accent2">Pay.</span></h1>
+    <h1>Learn <span class="accent">Digital Skills</span><br>That <span class="accent2">Actually Matter.</span></h1>
     <p class="hero-sub">Professional tech training and digital services for young learners, founders and professionals in Nigeria. From web development to AI automation, everything is delivered live, practical and mentor-led.</p>
     <div class="hero-counters">
       <div class="hero-count"><div class="big counter" data-count="12">12+</div><div class="small">Programs</div></div>
@@ -380,7 +384,7 @@
       <div class="hero-count"><div class="big">NG</div><div class="small">Based</div></div>
     </div>
     <div class="hero-actions">
-      <a href="#courses" class="btn-primary">Browse All Courses →</a>
+      <a href="#courses" class="btn-primary">Browse All Courses </a>
       <a href="#enroll" class="btn-secondary">Contact Us</a>
     </div>
   </div>
@@ -398,15 +402,15 @@
   <div class="about-inner">
     <div class="fade-in">
       <span class="section-label">About Us</span>
-      <h2 class="section-title">Empowering<br>the Next<br>Generation</h2>
+      <h2 class="section-title">Practical Training.<br>Real Skills.</h2>
       <p class="section-desc">SSB ICT Solutions delivers hands-on digital skills training and practical tech services for young learners, creators and professionals. Our live, instructor-led programs now cover web, design, marketing, AI and modern workflow automation — no prior experience needed.</p>
       <p style="color:var(--muted);font-size:14px;">Lead Instructor: <strong style="color:var(--white)">Samuel Shola</strong> — SSB ICT Solutions, Nigeria</p>
     </div>
     <div class="about-highlights fade-in">
-      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">🌱</div><div class="highlight-text"><h4>Beginner Friendly</h4><p>We guide you step-by-step from the ground up — no prior tech knowledge required.</p></div></div>
-      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">🎥</div><div class="highlight-text"><h4>Live Online Classes</h4><p>Real-time sessions with your instructor. Ask questions and get instant answers.</p></div></div>
-      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">💼</div><div class="highlight-text"><h4>Real Projects & Portfolio</h4><p>Every course ends with a tangible project you can show employers or clients.</p></div></div>
-      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">🎓</div><div class="highlight-text"><h4>Certificate of Completion</h4><p>Every graduate receives an official SSB ICT Solutions certificate.</p></div></div>
+      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">01</div><div class="highlight-text"><h4>Beginner Friendly</h4><p>We guide you step-by-step from the ground up — no prior tech knowledge required.</p></div></div>
+      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">02</div><div class="highlight-text"><h4>Live Online Classes</h4><p>Real-time sessions with your instructor. Ask questions and get instant answers.</p></div></div>
+      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">03</div><div class="highlight-text"><h4>Real Projects & Portfolio</h4><p>Every course ends with a tangible project you can show employers or clients.</p></div></div>
+      <div class="highlight-item"><div class="highlight-icon" aria-hidden="true">04</div><div class="highlight-text"><h4>Certificate of Completion</h4><p>Every graduate receives an official SSB ICT Solutions certificate.</p></div></div>
     </div>
   </div>
 </section>
@@ -417,7 +421,7 @@
 <section class="courses-section" id="courses">
   <div class="courses-header fade-in">
     <span class="section-label">All Training Programs</span>
-    <h2 class="section-title">Choose Your Path</h2>
+    <h2 class="section-title">Our Training Programs</h2>
     <p class="section-desc">12 professional programs across web development, design, marketing, AI and modern business automation. All taught live online with mentorship and certificates included.</p>
   </div>
   <div class="filter-bar fade-in">
@@ -434,7 +438,6 @@
     <!-- 1 Frontend -->
     <div class="course-card fade-in" data-cat="dev">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">🖥️</span>
         <span class="course-cat-badge cat-dev">Development</span>
         <h3>Frontend Development</h3>
         <p>Build modern, responsive websites from scratch using HTML, CSS and JavaScript. Design interfaces that look great on any device.</p>
@@ -454,14 +457,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦200,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn">Enroll </a>
       </div>
     </div>
 
     <!-- 2 Backend PHP -->
     <div class="course-card fade-in" data-cat="dev">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">⚙️</span>
         <span class="course-cat-badge cat-dev">Development</span>
         <h3>Backend Development (PHP)</h3>
         <p>Learn server-side programming with PHP and MySQL. Build databases, login systems and fully dynamic web applications.</p>
@@ -481,14 +483,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦200,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn">Enroll </a>
       </div>
     </div>
 
     <!-- 3 Graphic Design -->
     <div class="course-card fade-in" data-cat="design">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">🎨</span>
         <span class="course-cat-badge cat-design">Design</span>
         <h3>Graphic Design</h3>
         <p>Create stunning visuals for brands, social media and print. Master industry tools and design principles used by professionals worldwide.</p>
@@ -508,14 +509,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦150,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#9333ea;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#9333ea;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 4 UI/UX -->
     <div class="course-card fade-in" data-cat="design">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">📐</span>
         <span class="course-cat-badge cat-design">Design</span>
         <h3>UI / UX Design</h3>
         <p>Design beautiful, intuitive user interfaces using Figma. Learn real design workflows used by product teams at top companies.</p>
@@ -535,14 +535,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦150,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#9333ea;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#9333ea;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 5 Digital Marketing -->
     <div class="course-card fade-in" data-cat="marketing">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">📈</span>
         <span class="course-cat-badge cat-marketing">Marketing</span>
         <h3>Digital Marketing</h3>
         <p>Learn to promote businesses online. Run paid campaigns, grow audiences and generate consistent sales using proven digital strategies.</p>
@@ -562,14 +561,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦120,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:var(--orange);color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:var(--orange);color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 6 Social Media -->
     <div class="course-card fade-in" data-cat="social">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">📱</span>
         <span class="course-cat-badge cat-social">Social Media</span>
         <h3>Social Media Management</h3>
         <p>Manage and grow social media pages for businesses. Create content strategies that build real, engaged and paying audiences.</p>
@@ -589,14 +587,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦100,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#3b82f6;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#3b82f6;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 7 SEO -->
     <div class="course-card fade-in" data-cat="seo">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">🔍</span>
         <span class="course-cat-badge cat-seo">SEO</span>
         <h3>Search Engine Optimisation</h3>
         <p>Get websites ranking on Google. Learn keyword research, technical SEO, link building and content strategies that drive organic traffic.</p>
@@ -616,14 +613,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦200,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#ca8a04;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#ca8a04;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 8 Content Creation -->
     <div class="course-card fade-in" data-cat="social">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">🎬</span>
         <span class="course-cat-badge cat-social">Social Media</span>
         <h3>Content Creation & Video</h3>
         <p>Create scroll-stopping video content for YouTube, TikTok and Instagram. Master filming, editing, storytelling and monetisation.</p>
@@ -643,14 +639,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦100,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#3b82f6;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#3b82f6;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 9 AI Prompt Engineering -->
     <div class="course-card fade-in" data-cat="ai">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">🤖</span>
         <span class="course-cat-badge cat-ai">AI & Automation</span>
         <h3>AI Prompt Engineering</h3>
         <p>Learn how to write high-quality prompts that get reliable results from ChatGPT and other AI tools for business, content, research and productivity.</p>
@@ -670,14 +665,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦120,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#0891b2;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#0891b2;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 10 AI Automation -->
     <div class="course-card fade-in" data-cat="ai">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">⚡</span>
         <span class="course-cat-badge cat-ai">AI & Automation</span>
         <h3>AI Automation & No-Code Workflows</h3>
         <p>Automate repetitive tasks using AI tools, forms, spreadsheets and no-code platforms so businesses can save time and scale operations faster.</p>
@@ -697,14 +691,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦150,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#0891b2;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#0891b2;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 11 Data Analysis -->
     <div class="course-card fade-in" data-cat="ai">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">📊</span>
         <span class="course-cat-badge cat-ai">AI & Automation</span>
         <h3>Data Analysis & Reporting</h3>
         <p>Turn raw data into clear business insights using spreadsheets, dashboards and AI-assisted analysis techniques for better decision-making.</p>
@@ -724,14 +717,13 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦130,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn" style="background:#0891b2;color:white">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn" style="background:#0891b2;color:white">Enroll </a>
       </div>
     </div>
 
     <!-- 12 Website Management -->
     <div class="course-card fade-in" data-cat="dev">
       <div class="course-card-top">
-        <span class="course-icon" aria-hidden="true">🛠️</span>
         <span class="course-cat-badge cat-dev">Development</span>
         <h3>Website Management & Tech Support</h3>
         <p>Support businesses with website updates, content uploads, plugin setup, basic troubleshooting and day-to-day technical maintenance.</p>
@@ -751,7 +743,7 @@
       </div>
       <div class="course-card-footer">
         <div class="course-price">₦120,000 <sub>/ course</sub></div>
-        <a href="#enroll" class="course-enroll-btn">Enroll →</a>
+        <a href="#enroll" class="course-enroll-btn">Enroll </a>
       </div>
     </div>
 
@@ -765,19 +757,19 @@
   <div class="structure-inner">
     <div class="fade-in">
       <span class="section-label">How It Works</span>
-      <h2 class="section-title">Simple,<br>Structured<br>Learning</h2>
+      <h2 class="section-title">Clear, Structured<br>Learning</h2>
       <ul class="structure-list">
         <li><span class="list-dot"></span>Format<span class="list-val">Live Online</span></li>
         <li><span class="list-dot"></span>Sessions Per Week<span class="list-val">2 Classes</span></li>
         <li><span class="list-dot"></span>Session Length<span class="list-val">1.5 Hours</span></li>
         <li><span class="list-dot"></span>Duration<span class="list-val">8 – 12 Weeks</span></li>
         <li><span class="list-dot"></span>Level<span class="list-val">Beginner Friendly</span></li>
-        <li><span class="list-dot"></span>Mentorship<span class="list-val">1-on-1 ✓</span></li>
-        <li><span class="list-dot"></span>Certificate<span class="list-val">Included ✓</span></li>
+        <li><span class="list-dot"></span>Mentorship<span class="list-val">1-on-1 </span></li>
+        <li><span class="list-dot"></span>Certificate<span class="list-val">Included </span></li>
       </ul>
     </div>
     <div class="fade-in">
-      <p style="color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:20px;">Your Learning Journey</p>
+      <p style="color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:20px;">What to Expect</p>
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-line"><div class="tl-dot"></div><div class="tl-connector"></div></div>
@@ -813,7 +805,7 @@
     <div class="faq-grid fade-in">
       <details class="faq-item">
         <summary>What if I have no experience?</summary>
-        <p>No problem at all! Our courses are designed for absolute beginners. We'll guide you from the very first step, assuming no prior knowledge.</p>
+        <p>Our courses are designed for absolute beginners. We guide you from the very first step, assuming no prior knowledge.</p>
       </details>
       <details class="faq-item">
         <summary>Are the classes live or pre-recorded?</summary>
@@ -842,17 +834,17 @@
   </div>
   <div class="testimonials-grid">
     <div class="testimonial-card fade-in">
-      <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <div class="testimonial-stars" aria-label="5 out of 5 stars">5/5</div>
       <p class="testimonial-quote">"The frontend course took me from zero to building real websites. The instructor explained everything clearly and the final project gave me a portfolio I'm proud to show."</p>
       <div class="testimonial-person"><div class="testimonial-avatar" aria-hidden="true">A</div><div><strong>Abubakar Ismaila</strong><span>Frontend Development · Kano</span></div></div>
     </div>
     <div class="testimonial-card fade-in">
-      <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <div class="testimonial-stars" aria-label="5 out of 5 stars">5/5</div>
       <p class="testimonial-quote">"I landed my first freelance client two weeks after finishing. The live classes and one-on-one mentorship made all the difference."</p>
       <div class="testimonial-person"><div class="testimonial-avatar" aria-hidden="true">J</div><div><strong>John Samson</strong><span>Graphic Design · Freelance</span></div></div>
     </div>
     <div class="testimonial-card fade-in">
-      <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <div class="testimonial-stars" aria-label="5 out of 5 stars">5/5</div>
       <p class="testimonial-quote">"The AI automation training paid for itself within a month — I now save hours every week running my business."</p>
       <div class="testimonial-person"><div class="testimonial-avatar" aria-hidden="true">J</div><div><strong>Julius Okafor</strong><span>AI Automation · Lagos</span></div></div>
     </div>
@@ -868,10 +860,10 @@
       <span class="section-label">Get in Touch</span>
       <h2 class="section-title">Ready to<br>Start?</h2>
       <p style="color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:38px;">Reach out and we'll walk you through the best course or service for your goals, schedule and enrollment — no obligation.</p>
-      <div class="contact-detail"><div class="contact-icon" aria-hidden="true">👨🏫</div><div class="contact-text"><label>Instructor</label><span>Samuel Shola</span></div></div>
-      <div class="contact-detail"><div class="contact-icon" aria-hidden="true">🏢</div><div class="contact-text"><label>Organisation</label><span>SSB ICT Solutions, Nigeria</span></div></div>
-      <div class="contact-detail"><div class="contact-icon" aria-hidden="true">✉️</div><div class="contact-text"><label>Email</label><span><a href="mailto:sholy.sam007@gmail.com">sholy.sam007@gmail.com</a></span></div></div>
-      <div class="contact-detail"><div class="contact-icon" aria-hidden="true">💬</div><div class="contact-text"><label>WhatsApp</label><span><a href="https://wa.me/2347034937176" target="_blank" rel="noopener">+2347034937176</a></span></div></div>
+      <div class="contact-detail"><div class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.2"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg></div><div class="contact-text"><label>Instructor</label><span>Samuel Shola</span></div></div>
+      <div class="contact-detail"><div class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div><div class="contact-text"><label>Organisation</label><span>SSB ICT Solutions, Nigeria</span></div></div>
+      <div class="contact-detail"><div class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m22 7-10 7L2 7"/></svg></div><div class="contact-text"><label>Email</label><span><a href="mailto:sholy.sam007@gmail.com">sholy.sam007@gmail.com</a></span></div></div>
+      <div class="contact-detail"><div class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 9.5c.5 2 2 3.5 4 4l1.2-1.2 2.3.7-.5 1.8c-2.8.7-6.3-1.5-7.8-4.3-.5-1-.6-2 0-2.8L9 7.5l1.2 2Z"/></svg></div><div class="contact-text"><label>WhatsApp</label><span><a href="https://wa.me/2347047077731" target="_blank" rel="noopener">+234 704 707 7731</a></span></div></div>
     </div>
     <div class="fade-in">
       <p style="color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:20px;">Send an Enquiry</p>
@@ -888,7 +880,6 @@
           <label for="course">Course or Service of Interest</label>
           <select id="course" name="course">
             <option value="">Select a course</option>
-            <option>2-Day Vibe Coding Training (Early Bird ₦10,000)</option>
             <option>Frontend Development (HTML, CSS, JS)</option>
             <option>Backend Development (PHP)</option>
             <option>Graphic Design</option>
@@ -906,14 +897,14 @@
         </div>
         <div class="form-group"><label for="message">Message (optional)</label><textarea id="message" name="message" rows="3" placeholder="Any questions or requirements?"></textarea></div>
         <div id="contactMsg" class="form-msg" role="status" aria-live="polite"></div>
-        <button type="submit" class="btn-submit">Send Enquiry →</button>
+        <button type="submit" class="btn-submit">Send Enquiry </button>
       </form>
     </div>
   </div>
 </section>
 
 <!-- BACK TO TOP -->
-<button id="backToTop" class="back-to-top" aria-label="Back to Top">↑</button>
+<button id="backToTop" class="back-to-top" aria-label="Back to Top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg></button>
 
 <!-- FOOTER -->
 <footer>
@@ -939,7 +930,6 @@
     <a href="#structure">How It Works</a>
     <a href="#faq">FAQ</a>
     <a href="#testimonials">Reviews</a>
-    <a href="vibe-coding.html" style="color:var(--orange)">Vibe Coding ₦10k</a>
     <a href="#enroll">Enroll</a>
   </div>
 </footer>
@@ -999,24 +989,23 @@
 
   // Hero ticker
   const courses = [
-    { icon:'🖥️', name:'Frontend Development',     dur:'12 Weeks', cat:'dev'       },
-    { icon:'⚙️', name:'Backend Dev (PHP)',          dur:'12 Weeks', cat:'dev'       },
-    { icon:'🎨', name:'Graphic Design',             dur:'10 Weeks', cat:'design'    },
-    { icon:'📐', name:'UI / UX Design',             dur:'10 Weeks', cat:'design'    },
-    { icon:'📈', name:'Digital Marketing',          dur:'8 Weeks',  cat:'marketing' },
-    { icon:'📱', name:'Social Media Management',    dur:'8 Weeks',  cat:'social'    },
-    { icon:'🔍', name:'SEO',                        dur:'8 Weeks',  cat:'seo'       },
-    { icon:'🎬', name:'Content Creation & Video',   dur:'8 Weeks',  cat:'social'    },
-    { icon:'🤖', name:'AI Prompt Engineering',      dur:'6 Weeks',  cat:'ai'        },
-    { icon:'⚡', name:'AI Automation',               dur:'8 Weeks',  cat:'ai'        },
-    { icon:'📊', name:'Data Analysis & Reporting',  dur:'8 Weeks',  cat:'ai'        },
-    { icon:'🛠️', name:'Website Management',         dur:'6 Weeks',  cat:'dev'       },
+    { name:'Frontend Development',     dur:'12 Weeks', cat:'dev'       },
+    { name:'Backend Dev (PHP)',          dur:'12 Weeks', cat:'dev'       },
+    { name:'Graphic Design',             dur:'10 Weeks', cat:'design'    },
+    { name:'UI / UX Design',             dur:'10 Weeks', cat:'design'    },
+    { name:'Digital Marketing',          dur:'8 Weeks',  cat:'marketing' },
+    { name:'Social Media Management',    dur:'8 Weeks',  cat:'social'    },
+    { name:'SEO',                        dur:'8 Weeks',  cat:'seo'       },
+    { name:'Content Creation & Video',   dur:'8 Weeks',  cat:'social'    },
+    { name:'AI Prompt Engineering',      dur:'6 Weeks',  cat:'ai'        },
+    { name:'AI Automation',               dur:'8 Weeks',  cat:'ai'        },
+    { name:'Data Analysis & Reporting',  dur:'8 Weeks',  cat:'ai'        },
+    { name:'Website Management',         dur:'6 Weeks',  cat:'dev'       },
   ];
   const labels = { dev:'Dev', design:'Design', marketing:'Marketing', social:'Social', seo:'SEO', ai:'AI' };
   const ticker = document.getElementById('ticker');
   [...courses, ...courses].forEach(c => {
     ticker.innerHTML += `<div class="ticker-pill">
-      <span class="pill-icon">${c.icon}</span>
       <span class="pill-name">${c.name}</span>
       <span class="pill-cat cat-pill-${c.cat}">${labels[c.cat]}</span>
       <span class="pill-dur">${c.dur}</span>
@@ -1062,7 +1051,7 @@
       return;
     }
 
-    const phoneNumber = '2347034937176';
+    const phoneNumber = '2347047077731';
 
     let text = `Hello SSB ICT Solutions, I have an enquiry from your website:\n\n` +
                `*Name:* ${name}\n` +
@@ -1078,7 +1067,7 @@
 
     window.open(url, '_blank', 'noopener');
     contactMsg.className = 'form-msg ok';
-    contactMsg.innerHTML = 'Opening WhatsApp with your enquiry… If nothing happens, <a href="' + url + '" target="_blank" rel="noopener">tap here to send it →</a>';
+    contactMsg.innerHTML = 'Opening WhatsApp with your enquiry… If nothing happens, <a href="' + url + '" target="_blank" rel="noopener">tap here to send it </a>';
   });
 
   // Back to Top
